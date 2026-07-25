@@ -1,0 +1,17 @@
+import Navbar from "../components/Navbar";
+import Hero from "../components/Hero";
+import FeaturedAlbums from "../components/FeaturedAlbums";
+import Footer from "../components/Footer";
+
+function Home() {
+  return (
+    <>
+      <Navbar />
+      <Hero />
+      <FeaturedAlbums />
+      <Footer />
+    </>
+  );
+}
+
+export default Home;
